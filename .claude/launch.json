@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ppl-trainer",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "3737", "/Users/a123/Desktop/airTest"],
+      "port": 3737
+    }
+  ]
+}

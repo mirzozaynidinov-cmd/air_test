@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import pdfplumber; print\\('pdfplumber ok'\\)\")",
+      "Bash(python3 -c \"from pypdf import PdfReader; print\\('pypdf ok'\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import pdfplumber; print\\('ok'\\)\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx serve *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3737/)",
+      "Bash(pkill -f \"serve\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/)",
+      "Bash(python3 extract_questions.py)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git config *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

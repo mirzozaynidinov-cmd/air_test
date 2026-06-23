@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>PPL Exam Trainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME SCREEN -->
+<div id="screen-home" class="screen active">
+  <div class="hud-header">
+    <div class="callsign">PPL EXAM TRAINER</div>
+    <div class="subtitle">Private Pilot Licence · EU Official</div>
+    <div class="total-stats" id="home-stats"></div>
+  </div>
+
+  <div class="category-grid" id="category-grid"></div>
+
+  <div class="session-picker">
+    <div class="session-label">SESSION LENGTH</div>
+    <div class="session-options">
+      <button class="sess-btn" data-n="20">20</button>
+      <button class="sess-btn active" data-n="40">40</button>
+      <button class="sess-btn" data-n="0">ALL</button>
+    </div>
+  </div>
+
+  <div class="home-actions">
+    <button class="btn-primary btn-wide" id="btn-all">
+      <span class="btn-icon">✈</span> ALL CATEGORIES
+    </button>
+    <button class="btn-secondary btn-wide" id="btn-shuffle">
+      <span class="btn-icon">⇄</span> RANDOM SHUFFLE
+    </button>
+  </div>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div id="screen-quiz" class="screen">
+  <div class="quiz-header">
+    <button class="btn-back" id="btn-back">← BACK</button>
+    <div class="quiz-meta">
+      <span class="quiz-category" id="quiz-category-label"></span>
+    </div>
+    <div class="streak-counter" id="streak-counter" style="display:none">🔥<span id="streak-num">0</span></div>
+  <div class="quiz-score-pill" id="quiz-score-display">0 pts</div>
+  </div>
+
+  <div class="progress-bar-wrap">
+    <div class="progress-bar" id="progress-bar"></div>
+    <div class="progress-label" id="progress-label">1 / 10</div>
+  </div>
+
+  <div class="question-card">
+    <div class="question-number" id="q-number">Q1</div>
+    <div class="question-text" id="q-text"></div>
+  </div>
+
+  <div class="options-grid" id="options-grid"></div>
+
+  <div class="quiz-footer" id="quiz-footer" style="display:none">
+    <div class="feedback-bar" id="feedback-bar">
+      <span class="feedback-icon" id="feedback-icon"></span>
+      <span class="feedback-msg" id="feedback-msg"></span>
+    </div>
+    <button class="btn-next" id="btn-next">NEXT →</button>
+  </div>
+</div>
+
+<!-- RESULTS SCREEN -->
+<div id="screen-results" class="screen">
+  <div class="results-header">
+    <div class="results-callsign">MISSION COMPLETE</div>
+  </div>
+
+  <div class="score-circle-wrap">
+    <div class="score-circle" id="score-circle">
+      <div class="score-pct" id="score-pct">0%</div>
+      <div class="score-label">SCORE</div>
+    </div>
+  </div>
+
+  <div class="score-details" id="score-details"></div>
+
+  <div class="streak-badge" id="streak-badge" style="display:none">
+    <span>🏆</span> PERFECT SCORE!
+  </div>
+
+  <div class="results-actions">
+    <button class="btn-primary btn-wide" id="btn-retry">↺ TRY AGAIN</button>
+    <button class="btn-secondary btn-wide" id="btn-home">⌂ MAIN MENU</button>
+  </div>
+</div>
+
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
